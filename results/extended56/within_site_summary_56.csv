@@ -1,0 +1,7 @@
+analysis,within_site_AUC,null_97_5,perm_p,AUC_site09,AUC_site61,pairs
+spacing: all 91,0.446,0.712,0.583,0.314,0.529,175
+spacing: minus 9 geometry+extremes,0.463,0.712,0.547,0.329,0.548,175
+spacing: 9 geometry+extremes only,0.309,0.715,0.89,0.4,0.25,175
+fixed: all 91,0.514,0.717,0.403,0.4,0.587,175
+fixed: minus 9 geometry+extremes,0.509,0.72,0.405,0.386,0.587,175
+fixed: 9 geometry+extremes only,0.56,0.706,0.265,0.557,0.567,175
